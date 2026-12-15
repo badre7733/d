@@ -1,30 +1,30 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="ca">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>EMT International | Movilidad Erasmus+ — Institut Escola Municipal del Treball</title>
-  <meta name="description" content="Portal oficial de movilidad internacional y programas Erasmus+ del Institut Escola Municipal del Treball (EMT Granollers). Información, galería, horarios, ubicación y contacto." />
-  <meta name="keywords" content="EMT Granollers, Erasmus+, EMT International, Institut Escola Municipal del Treball, movilidad europea, prácticas en el extranjero" />
+  <title>EMT International | Mobilitat Erasmus+ — Institut Escola Municipal del Treball</title>
+  <meta name="description" content="Portal oficial de mobilitat internacional i programes Erasmus+ de l'Institut Escola Municipal del Treball (EMT Granollers). Informació, galeria, horaris, ubicació i contacte." />
+  <meta name="keywords" content="EMT Granollers, Erasmus+, EMT International, Institut Escola Municipal del Treball, mobilitat europea, pràctiques a l'estranger" />
   <meta name="author" content="Institut Escola Municipal del Treball (EMT)" />
   <meta name="theme-color" content="#003A70" />
 
   <!-- Open Graph / SEO social -->
   <meta property="og:title" content="EMT International — Programa Erasmus+ EMT Granollers" />
-  <meta property="og:description" content="Experiencias internacionales, movilidad académica y prácticas Erasmus+ en el Institut Escola Municipal del Treball." />
+  <meta property="og:description" content="Experiències internacionals, mobilitat acadèmica i pràctiques Erasmus+ a l'Institut Escola Municipal del Treball." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.institutemt.cat/" />
 
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <!-- Enlace de accesibilidad para saltar al contenido principal -->
-  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+  <!-- Enllaç d'accessibilitat -->
+  <a href="#main-content" class="skip-link" data-i18n="skip_link">Salta al contingut principal</a>
 
-  <!-- CABECERA Y NAVEGACIÓN -->
+  <!-- CAPÇALERA I NAVEGACIÓ -->
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="EMT International - Inicio">
+      <a href="#top" class="brand" aria-label="EMT International - Inici">
         <span class="brand-badge" aria-hidden="true">EMT</span>
         <div class="brand-text">
           <span class="brand-title">EMT International</span>
@@ -32,26 +32,42 @@
         </div>
       </a>
 
-      <button
-        class="nav-toggle"
-        id="navToggle"
-        aria-expanded="false"
-        aria-controls="primaryNav"
-        aria-label="Abrir menú de navegación"
-      >
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-      </button>
+      <div class="header-controls">
+        <!-- Selector d'idioma (Català per defecte + idiomes participants Erasmus+) -->
+        <div class="lang-switcher">
+          <label for="langSelect" class="sr-only" data-i18n="lang_label">Idioma</label>
+          <select id="langSelect" class="lang-select" aria-label="Seleccionar idioma">
+            <option value="ca" selected>CA · Català</option>
+            <option value="es">ES · Español</option>
+            <option value="en">EN · English</option>
+            <option value="fr">FR · Français</option>
+            <option value="de">DE · Deutsch</option>
+            <option value="it">IT · Italiano</option>
+            <option value="pt">PT · Português</option>
+          </select>
+        </div>
 
-      <nav class="primary-nav" id="primaryNav" aria-label="Navegación principal">
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+          aria-label="Obrir menú de navegació"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Navegació principal">
         <ul class="nav-list">
-          <li><a href="#inicio" class="nav-link">Inicio</a></li>
-          <li><a href="#galeria" class="nav-link">Galería</a></li>
-          <li><a href="#horarios" class="nav-link">Horarios</a></li>
-          <li><a href="#ubicacion" class="nav-link">Ubicación</a></li>
-          <li><a href="#documentacion" class="nav-link">Documentación</a></li>
-          <li><a href="#contacto" class="btn btn-primary btn-sm nav-cta">Contacto</a></li>
+          <li><a href="#inicio" class="nav-link" data-i18n="nav_home">Inici</a></li>
+          <li><a href="#galeria" class="nav-link" data-i18n="nav_gallery">Galeria</a></li>
+          <li><a href="#horarios" class="nav-link" data-i18n="nav_hours">Horaris</a></li>
+          <li><a href="#ubicacion" class="nav-link" data-i18n="nav_location">Ubicació</a></li>
+          <li><a href="#documentacion" class="nav-link" data-i18n="nav_docs">Documentació</a></li>
+          <li><a href="#contacto" class="btn btn-primary btn-sm nav-cta" data-i18n="nav_contact">Contacte</a></li>
         </ul>
       </nav>
     </div>
@@ -62,28 +78,28 @@
     <section class="hero" id="inicio" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-content reveal">
-          <span class="eyebrow">Institut Escola Municipal del Treball · Programa Europeo</span>
-          <h1 id="hero-title">Tu futuro profesional empieza cruzando fronteras</h1>
-          <p class="hero-lead">
-            Impulsamos la movilidad internacional del alumnado y profesorado de <strong>EMT Granollers</strong> a través del programa <strong>Erasmus+</strong>: prácticas en empresas europeas, aprendizaje intercultural y crecimiento académico.
+          <span class="eyebrow" data-i18n="hero_eyebrow">Institut Escola Municipal del Treball · Programa Europeu</span>
+          <h1 id="hero-title" data-i18n="hero_title">El teu futur professional comença creuant fronteres</h1>
+          <p class="hero-lead" data-i18n="hero_lead">
+            Impulsem la mobilitat internacional de l'alumnat i professorat de <strong>EMT Granollers</strong> a través del programa <strong>Erasmus+</strong>: pràctiques en empreses europees, aprenentatge intercultural i creixement acadèmic.
           </p>
           <div class="hero-actions">
-            <a href="#contacto" class="btn btn-primary btn-lg">Contactar con Coordinación</a>
-            <a href="https://www.instagram.com/emtinternational/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">
-              Ver @emtinternational
+            <a href="#contacto" class="btn btn-primary btn-lg" data-i18n="hero_cta_primary">Contactar amb Coordinació</a>
+            <a href="https://www.instagram.com/emtinternational/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg" data-i18n="hero_cta_secondary">
+              Veure @emtinternational
             </a>
           </div>
-          <dl class="hero-highlights" aria-label="Datos clave del programa">
+          <dl class="hero-highlights" aria-label="Dades clau del programa">
             <div class="highlight-item">
-              <dt>Programa</dt>
+              <dt data-i18n="hl_program_label">Programa</dt>
               <dd>Erasmus+ KA1</dd>
             </div>
             <div class="highlight-item">
-              <dt>Centro</dt>
+              <dt data-i18n="hl_center_label">Centre</dt>
               <dd>INS EMT Granollers</dd>
             </div>
             <div class="highlight-item">
-              <dt>Comunidad</dt>
+              <dt data-i18n="hl_community_label">Comunitat</dt>
               <dd>@emtinternational</dd>
             </div>
           </dl>
@@ -92,143 +108,142 @@
         <div class="hero-visual reveal">
           <div class="hero-card">
             <img
-              src="assets/img/instagram/post-1.jpg"
-              alt="Movilidad internacional Erasmus+ de EMT International"
+              src="assets/img/instagram/post-1.svg"
+              alt="Mobilitat internacional Erasmus+ de EMT International"
               width="600"
               height="600"
               loading="eager"
             />
             <div class="hero-card-caption">
-              <span class="badge-live">Instagram Oficial</span>
-              <p>Sigue el día a día de nuestras movilidades en <strong>@emtinternational</strong></p>
+              <span class="badge-live" data-i18n="hero_badge">Instagram Oficial</span>
+              <p data-i18n="hero_caption">Segueix el dia a dia de les nostres mobilitats a <strong>@emtinternational</strong></p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- GALERÍA DE INSTAGRAM -->
+    <!-- GALERIA D'INSTAGRAM -->
     <section class="section section-alt" id="galeria" aria-labelledby="galeria-title">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">Comunidad en movimiento</span>
-          <h2 id="galeria-title">Galería de @emtinternational</h2>
-          <p class="section-desc">
-            Selección visual de nuestras publicaciones oficiales en Instagram. Haz clic en cualquier imagen para ampliarla o visita nuestro perfil para ver los posts completos.
+          <span class="section-tag" data-i18n="gallery_tag">Comunitat en moviment</span>
+          <h2 id="galeria-title" data-i18n="gallery_title">Galeria de @emtinternational</h2>
+          <p class="section-desc" data-i18n="gallery_desc">
+            Selecció visual de les nostres publicacions oficials a Instagram. Fes clic a qualsevol imatge per ampliar-la o visita el nostre perfil per veure els posts complets.
           </p>
         </div>
 
-        <!-- Cuadrícula preparada para las imágenes descargadas de @emtinternational -->
         <div class="gallery-grid" id="instagramGallery">
           <article class="gallery-item reveal">
-            <button type="button" class="gallery-trigger" data-img="assets/img/instagram/post-1.jpg" data-caption="Post 1 — Movilidad Erasmus+ EMT International. Reemplaza este archivo por una captura/foto real de @emtinternational." aria-label="Ampliar imagen 1 de Instagram">
-              <img src="assets/img/instagram/post-1.jpg" alt="Publicación 1 de EMT International en Instagram" width="500" height="500" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="assets/img/instagram/post-1.svg" data-caption-key="post_1_caption">
+              <img src="assets/img/instagram/post-1.svg" alt="Publicació 1 de EMT International a Instagram" width="500" height="500" loading="lazy" />
               <div class="gallery-overlay">
-                <span>Ampliar imagen</span>
+                <span data-i18n="gallery_zoom">Ampliar imatge</span>
               </div>
             </button>
           </article>
 
           <article class="gallery-item reveal">
-            <button type="button" class="gallery-trigger" data-img="assets/img/instagram/post-2.jpg" data-caption="Post 2 — Prácticas en Europa EMT Granollers. Reemplaza este archivo por una foto real de @emtinternational." aria-label="Ampliar imagen 2 de Instagram">
-              <img src="assets/img/instagram/post-2.jpg" alt="Publicación 2 de EMT International en Instagram" width="500" height="500" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="assets/img/instagram/post-2.svg" data-caption-key="post_2_caption">
+              <img src="assets/img/instagram/post-2.svg" alt="Publicació 2 de EMT International a Instagram" width="500" height="500" loading="lazy" />
               <div class="gallery-overlay">
-                <span>Ampliar imagen</span>
+                <span data-i18n="gallery_zoom">Ampliar imatge</span>
               </div>
             </button>
           </article>
 
           <article class="gallery-item reveal">
-            <button type="button" class="gallery-trigger" data-img="assets/img/instagram/post-3.jpg" data-caption="Post 3 — Encuentros internacionales y acogida. Reemplaza este archivo por una foto real de @emtinternational." aria-label="Ampliar imagen 3 de Instagram">
-              <img src="assets/img/instagram/post-3.jpg" alt="Publicación 3 de EMT International en Instagram" width="500" height="500" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="assets/img/instagram/post-3.svg" data-caption-key="post_3_caption">
+              <img src="assets/img/instagram/post-3.svg" alt="Publicació 3 de EMT International a Instagram" width="500" height="500" loading="lazy" />
               <div class="gallery-overlay">
-                <span>Ampliar imagen</span>
+                <span data-i18n="gallery_zoom">Ampliar imatge</span>
               </div>
             </button>
           </article>
 
           <article class="gallery-item reveal">
-            <button type="button" class="gallery-trigger" data-img="assets/img/instagram/post-4.jpg" data-caption="Post 4 — Experiencias de alumnado en destino. Reemplaza este archivo por una foto real de @emtinternational." aria-label="Ampliar imagen 4 de Instagram">
-              <img src="assets/img/instagram/post-4.jpg" alt="Publicación 4 de EMT International en Instagram" width="500" height="500" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="assets/img/instagram/post-4.svg" data-caption-key="post_4_caption">
+              <img src="assets/img/instagram/post-4.svg" alt="Publicació 4 de EMT International a Instagram" width="500" height="500" loading="lazy" />
               <div class="gallery-overlay">
-                <span>Ampliar imagen</span>
+                <span data-i18n="gallery_zoom">Ampliar imatge</span>
               </div>
             </button>
           </article>
 
           <article class="gallery-item reveal">
-            <button type="button" class="gallery-trigger" data-img="assets/img/instagram/post-5.jpg" data-caption="Post 5 — Proyectos europeos EMT. Reemplaza este archivo por una foto real de @emtinternational." aria-label="Ampliar imagen 5 de Instagram">
-              <img src="assets/img/instagram/post-5.jpg" alt="Publicación 5 de EMT International en Instagram" width="500" height="500" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="assets/img/instagram/post-5.svg" data-caption-key="post_5_caption">
+              <img src="assets/img/instagram/post-5.svg" alt="Publicació 5 de EMT International a Instagram" width="500" height="500" loading="lazy" />
               <div class="gallery-overlay">
-                <span>Ampliar imagen</span>
+                <span data-i18n="gallery_zoom">Ampliar imatge</span>
               </div>
             </button>
           </article>
 
           <article class="gallery-item reveal">
-            <button type="button" class="gallery-trigger" data-img="assets/img/instagram/post-6jpg" data-caption="Post 6 — Convocatorias y sesiones informativas. Reemplaza este archivo por una foto real de @emtinternational." aria-label="Ampliar imagen 6 de Instagram">
-              <img src="assets/img/instagram/post-6.jpg" alt="Publicación 6 de EMT International en Instagram" width="500" height="500" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="assets/img/instagram/post-6.svg" data-caption-key="post_6_caption">
+              <img src="assets/img/instagram/post-6.svg" alt="Publicació 6 de EMT International a Instagram" width="500" height="500" loading="lazy" />
               <div class="gallery-overlay">
-                <span>Ampliar imagen</span>
+                <span data-i18n="gallery_zoom">Ampliar imatge</span>
               </div>
             </button>
           </article>
         </div>
 
         <div class="section-footer reveal">
-          <a href="https://www.instagram.com/emtinternational/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-            Explorar todas las publicaciones en Instagram &rarr;
+          <a href="https://www.instagram.com/emtinternational/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="gallery_more">
+            Explorar totes les publicacions a Instagram &rarr;
           </a>
         </div>
       </div>
     </section>
 
-    <!-- HORARIOS DE ATENCIÓN -->
+    <!-- HORARIS D'ATENCIÓ -->
     <section class="section" id="horarios" aria-labelledby="horarios-title">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">Atención al alumnado y familias</span>
-          <h2 id="horarios-title">Horarios del Centro y Coordinación</h2>
-          <p class="section-desc">
-            Consulta las franjas habituales de secretaría y atención presencial en el Institut Escola Municipal del Treball. Se recomienda concertar cita previa por correo electrónico.
+          <span class="section-tag" data-i18n="hours_tag">Atenció a l'alumnat i famílies</span>
+          <h2 id="horarios-title" data-i18n="hours_title">Horaris del Centre i Coordinació</h2>
+          <p class="section-desc" data-i18n="hours_desc">
+            Consulta les franges habituals de secretaria i atenció presencial a l'Institut Escola Municipal del Treball. Es recomana concertar cita prèvia per correu electrònic.
           </p>
         </div>
 
         <div class="cards-grid two-cols">
           <article class="info-card reveal">
             <div class="card-icon" aria-hidden="true">🕒</div>
-            <h3>Horario General del Instituto</h3>
+            <h3 data-i18n="hours_card1_title">Horari General de l'Institut</h3>
             <ul class="schedule-list">
               <li>
-                <span>Lunes a Viernes (Mañanas)</span>
+                <span data-i18n="hours_mon_fri_m">Dilluns a Divendres (Matins)</span>
                 <strong>08:00 – 14:30 h</strong>
               </li>
               <li>
-                <span>Lunes a Viernes (Tardes)</span>
+                <span data-i18n="hours_mon_fri_a">Dilluns a Divendres (Tardes)</span>
                 <strong>15:00 – 21:00 h</strong>
               </li>
               <li>
-                <span>Sábados y Domingos</span>
-                <strong>Cerrado</strong>
+                <span data-i18n="hours_weekend">Dissabtes i Diumenges</span>
+                <strong data-i18n="hours_closed">Tancat</strong>
               </li>
             </ul>
           </article>
 
           <article class="info-card reveal">
             <div class="card-icon" aria-hidden="true">🌍</div>
-            <h3>Coordinación Internacional / Secretaría</h3>
+            <h3 data-i18n="hours_card2_title">Coordinació Internacional / Secretaria</h3>
             <ul class="schedule-list">
               <li>
-                <span>Atención Secretaría (Mañana)</span>
+                <span data-i18n="hours_sec_m">Atenció Secretaria (Matí)</span>
                 <strong>09:00 – 13:30 h</strong>
               </li>
               <li>
-                <span>Atención Secretaría (Tarde)</span>
+                <span data-i18n="hours_sec_a">Atenció Secretaria (Tarda)</span>
                 <strong>16:00 – 19:00 h</strong>
               </li>
               <li>
-                <span>Consultas Erasmus+</span>
-                <strong>Con cita previa por email</strong>
+                <span data-i18n="hours_erasmus">Consultes Erasmus+</span>
+                <strong data-i18n="hours_appointment">Amb cita prèvia per email</strong>
               </li>
             </ul>
           </article>
@@ -236,15 +251,15 @@
       </div>
     </section>
 
-    <!-- UBICACIÓN -->
+    <!-- UBICACIÓ -->
     <section class="section section-alt" id="ubicacion" aria-labelledby="ubicacion-title">
       <div class="container">
         <div class="location-grid">
           <div class="location-info reveal">
-            <span class="section-tag">Dónde estamos</span>
-            <h2 id="ubicacion-title">Ubicación en Granollers</h2>
-            <p>
-              Nos encontrarás en el campus del <strong>Institut Escola Municipal del Treball</strong>, un centro público de referencia tecnológica, industrial y de formación profesional en el Vallès Oriental.
+            <span class="section-tag" data-i18n="loc_tag">On som</span>
+            <h2 id="ubicacion-title" data-i18n="loc_title">Ubicació a Granollers</h2>
+            <p data-i18n="loc_desc">
+              Ens trobaràs al campus de l'<strong>Institut Escola Municipal del Treball</strong>, un centre públic de referència tecnològica, industrial i de formació professional al Vallès Oriental.
             </p>
             <address class="address-box">
               <strong>Institut Escola Municipal del Treball (EMT)</strong><br />
@@ -257,23 +272,25 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-primary"
+                data-i18n="loc_btn_map"
               >
-                Abrir en OpenStreetMap
+                Obrir a OpenStreetMap
               </a>
               <a
                 href="https://www.institutemt.cat/"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-outline"
+                data-i18n="loc_btn_web"
               >
-                Web oficial del instituto
+                Web oficial de l'institut
               </a>
             </div>
           </div>
 
           <div class="map-wrapper reveal">
             <iframe
-              title="Mapa de ubicación del Institut Escola Municipal del Treball en Granollers"
+              title="Mapa d'ubicació de l'Institut Escola Municipal del Treball a Granollers"
               src="https://www.openstreetmap.org/export/embed.html?bbox=2.2835%2C41.6015%2C2.2930%2C41.6068&amp;layer=mapnik&amp;marker=41.6042%2C2.2882"
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
@@ -283,71 +300,77 @@
       </div>
     </section>
 
-    <!-- DOCUMENTACIÓN (PREPARADO PARA EL FUTURO) -->
+    <!-- DOCUMENTACIÓ (FUTUR) -->
     <section class="section" id="documentacion" aria-labelledby="doc-title">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">Espacio reservado · Próximamente</span>
-          <h2 id="doc-title">Documentación Erasmus+</h2>
-          <p class="section-desc">
-            Este espacio está preparado para alojar las guías oficiales, baremos de selección, Learning Agreements y formularios de convocatoria en cuanto estén disponibles.
+          <span class="section-tag" data-i18n="docs_tag">Espai reservat · Properament</span>
+          <h2 id="doc-title" data-i18n="docs_title">Documentació Erasmus+</h2>
+          <p class="section-desc" data-i18n="docs_desc">
+            Aquest espai està preparat per allotjar les guies oficials, barems de selecció, Learning Agreements i formularis de convocatòria quan estiguin disponibles.
           </p>
         </div>
 
         <div class="cards-grid three-cols">
           <article class="doc-card reveal">
-            <span class="doc-status">Próximamente</span>
-            <h3>Bases y Convocatoria</h3>
-            <p>Requisitos académicos, criterios de baremación de idiomas y plazos de solicitud para alumnado de ciclos formativos.</p>
-            <span class="doc-meta">Formato previsto: PDF · Carpeta <code>/docs</code></span>
+            <div>
+              <span class="doc-status" data-i18n="docs_soon">Properament</span>
+              <h3 data-i18n="docs_c1_title">Bases i Convocatòria</h3>
+              <p data-i18n="docs_c1_desc">Requisits acadèmics, criteris de baremació d'idiomes i terminis de sol·licitud per a alumnat de cicles formatius.</p>
+            </div>
+            <span class="doc-meta" data-i18n="docs_c1_meta">Format previst: PDF · Carpeta <code>/docs</code></span>
           </article>
 
           <article class="doc-card reveal">
-            <span class="doc-status">Próximamente</span>
-            <h3>Guía del Estudiante</h3>
-            <p>Información práctica sobre alojamiento, transporte, seguro médico europeo, tarjeta sanitaria y gestión de becas.</p>
-            <span class="doc-meta">Formato previsto: PDF · Carpeta <code>/docs</code></span>
+            <div>
+              <span class="doc-status" data-i18n="docs_soon">Properament</span>
+              <h3 data-i18n="docs_c2_title">Guia de l'Estudiant</h3>
+              <p data-i18n="docs_c2_desc">Informació pràctica sobre allotjament, transport, assegurança mèdica europea, targeta sanitària i gestió de beques.</p>
+            </div>
+            <span class="doc-meta" data-i18n="docs_c2_meta">Format previst: PDF · Carpeta <code>/docs</code></span>
           </article>
 
           <article class="doc-card reveal">
-            <span class="doc-status">Próximamente</span>
-            <h3>Acuerdos de Aprendizaje</h3>
-            <p>Modelos oficiales de Learning Agreement, convenios de prácticas y certificados de estancia en empresa.</p>
-            <span class="doc-meta">Formato previsto: PDF / DOCX · Carpeta <code>/docs</code></span>
+            <div>
+              <span class="doc-status" data-i18n="docs_soon">Properament</span>
+              <h3 data-i18n="docs_c3_title">Acords d'Aprenentatge</h3>
+              <p data-i18n="docs_c3_desc">Models oficials de Learning Agreement, convenis de pràctiques i certificats d'estada en empresa.</p>
+            </div>
+            <span class="doc-meta" data-i18n="docs_c3_meta">Format previst: PDF / DOCX · Carpeta <code>/docs</code></span>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- CONTACTO DIRECTO (SIN FORMULARIOS FALSOS) -->
+    <!-- CONTACTE DIRECTE -->
     <section class="section contact-section" id="contacto" aria-labelledby="contacto-title">
       <div class="container">
         <div class="contact-banner reveal">
           <div class="contact-copy">
-            <span class="section-tag tag-light">Canales oficiales verificados</span>
-            <h2 id="contacto-title">¿Tienes dudas sobre tu movilidad Erasmus+?</h2>
-            <p>
-              Ponte en contacto directo con la secretaría y la coordinación internacional del centro a través de nuestros canales reales. Te responderemos a la mayor brevedad.
+            <span class="section-tag tag-light" data-i18n="contact_tag">Canals oficials verificats</span>
+            <h2 id="contacto-title" data-i18n="contact_title">Tens dubtes sobre la teva mobilitat Erasmus+?</h2>
+            <p data-i18n="contact_desc">
+              Posa't en contacte directe amb la secretaria i la coordinació internacional del centre a través dels nostres canals reals. Et respondrem al més aviat possible.
             </p>
           </div>
 
           <div class="contact-methods">
             <a href="mailto:oficines@iesemt.net?subject=Consulta%20Erasmus%2B%20EMT%20International" class="contact-card">
-              <span class="contact-label">Correo electrónico</span>
+              <span class="contact-label" data-i18n="contact_email_label">Correu electrònic</span>
               <strong class="contact-value">oficines@iesemt.net</strong>
-              <span class="contact-action">Escribir correo &rarr;</span>
+              <span class="contact-action" data-i18n="contact_email_action">Escriure correu &rarr;</span>
             </a>
 
             <a href="tel:+34938795518" class="contact-card">
-              <span class="contact-label">Teléfono del centro</span>
+              <span class="contact-label" data-i18n="contact_phone_label">Telèfon del centre</span>
               <strong class="contact-value">93 879 55 18</strong>
-              <span class="contact-action">Llamar ahora &rarr;</span>
+              <span class="contact-action" data-i18n="contact_phone_action">Trucar ara &rarr;</span>
             </a>
 
             <a href="https://www.instagram.com/emtinternational/" target="_blank" rel="noopener noreferrer" class="contact-card">
-              <span class="contact-label">Instagram oficial</span>
+              <span class="contact-label" data-i18n="contact_ig_label">Instagram oficial</span>
               <strong class="contact-value">@emtinternational</strong>
-              <span class="contact-action">Enviar mensaje directo &rarr;</span>
+              <span class="contact-action" data-i18n="contact_ig_action">Enviar missatge directe &rarr;</span>
             </a>
           </div>
         </div>
@@ -355,7 +378,7 @@
     </section>
   </main>
 
-  <!-- PIE DE PÁGINA -->
+  <!-- PEU DE PÀGINA -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
@@ -365,16 +388,16 @@
       <div class="footer-links">
         <a href="https://www.institutemt.cat/" target="_blank" rel="noopener noreferrer">institutemt.cat</a>
         <a href="https://www.instagram.com/emtinternational/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="#top">Volver arriba &uarr;</a>
+        <a href="#top" data-i18n="footer_top">Tornar amunt &uarr;</a>
       </div>
     </div>
   </footer>
 
-  <!-- VISOR MODAL (LIGHTBOX) PARA LA GALERÍA -->
+  <!-- VISOR MODAL (LIGHTBOX) -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
     <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
     <div class="lightbox-content">
-      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Cerrar imagen">&times;</button>
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Tancar imatge">&times;</button>
       <img src="" alt="" id="lightboxImg" />
       <p id="lightboxCaption"></p>
     </div>
