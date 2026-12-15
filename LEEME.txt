@@ -1,4 +1,0 @@
-Guarda aquí las fotos de tus publicaciones de Instagram (@emtinternational) con estos nombres:
-post-1.jpg  (portada, formato vertical 4:5)
-post-2.jpg ... post-7.jpg  (galería, formato cuadrado)
-Comprime cada imagen a menos de 200 KB (por ejemplo con squoosh.app).
