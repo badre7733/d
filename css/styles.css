@@ -1,19 +1,16 @@
 /* ==========================================================================
-   EMT INTERNATIONAL — ESTILOS PRINCIPALES
-   Inspirado en la identidad institucional de Institut Escola Municipal del Treball
+   EMT INTERNATIONAL — ESTILS PRINCIPALS
+   Ambientat en la identitat institucional de l'Institut Escola Municipal del Treball
    (https://www.institutemt.cat/)
    ========================================================================== */
 
 :root {
-  /* Paleta institucional EMT Granollers */
-  --color-primary: #003a70;       /* Azul marino institucional */
-  --color-primary-dark: #00264b;  /* Azul profundo para hover y contraste */
-  --color-primary-light: #e8f0f8; /* Tinte azul suave para fondos destacados */
-  --color-accent: #e30613;        /* Rojo corporativo / acento dinámico */
+  --color-primary: #003a70;
+  --color-primary-dark: #00264b;
+  --color-primary-light: #e8f0f8;
+  --color-accent: #e30613;
   --color-accent-dark: #b8050f;
-  --color-eu-blue: #003399;       /* Guiño sutil Unión Europea / Erasmus+ */
 
-  /* Neutros y superficies */
   --color-bg: #ffffff;
   --color-bg-alt: #f5f7fa;
   --color-surface: #ffffff;
@@ -21,21 +18,18 @@
   --color-text: #1a2433;
   --color-text-muted: #526075;
 
-  /* Tipografía y espaciado */
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --container-max: 1160px;
+  --container-max: 1180px;
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 20px;
 
-  /* Sombras y transiciones */
   --shadow-sm: 0 2px 8px rgba(0, 38, 75, 0.06);
   --shadow-md: 0 10px 28px rgba(0, 38, 75, 0.10);
   --shadow-lg: 0 20px 45px rgba(0, 38, 75, 0.14);
   --transition: 0.25s ease;
 }
 
-/* Reset limpio y accesible */
 *,
 *::before,
 *::after {
@@ -73,7 +67,17 @@ a {
   outline-offset: 3px;
 }
 
-/* Accesibilidad: Skip link */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
 .skip-link {
   position: absolute;
   top: -100px;
@@ -90,7 +94,6 @@ a {
   top: 16px;
 }
 
-/* Contenedor */
 .container {
   width: 100%;
   max-width: var(--container-max);
@@ -98,7 +101,7 @@ a {
   padding-inline: 20px;
 }
 
-/* Botones */
+/* Botons */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -117,8 +120,8 @@ a {
 }
 
 .btn-sm {
-  padding: 9px 18px;
-  font-size: 0.92rem;
+  padding: 9px 16px;
+  font-size: 0.9rem;
 }
 
 .btn-lg {
@@ -159,13 +162,13 @@ a {
 }
 
 /* ==========================================================================
-   CABECERA Y NAVEGACIÓN
+   CAPÇALERA, SELECTOR D'IDIOMA I NAVEGACIÓ
    ========================================================================== */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 900;
-  background-color: rgba(255, 255, 255, 0.95);
+  background-color: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--color-border);
 }
@@ -174,6 +177,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 16px;
   min-height: 76px;
 }
 
@@ -181,6 +185,7 @@ a {
   display: flex;
   align-items: center;
   gap: 12px;
+  flex-shrink: 0;
 }
 
 .brand-badge {
@@ -204,7 +209,7 @@ a {
 
 .brand-title {
   font-weight: 800;
-  font-size: 1.1rem;
+  font-size: 1.08rem;
   color: var(--color-primary);
   line-height: 1.15;
 }
@@ -215,10 +220,42 @@ a {
   font-weight: 500;
 }
 
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  order: 3;
+}
+
+.lang-select {
+  appearance: none;
+  background-color: var(--color-primary-light);
+  color: var(--color-primary-dark);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 8px 30px 8px 12px;
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23003a70' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  transition: border-color var(--transition), background-color var(--transition);
+}
+
+.lang-select:hover {
+  border-color: var(--color-primary);
+}
+
+.primary-nav {
+  order: 2;
+}
+
 .nav-list {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 20px;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -226,11 +263,12 @@ a {
 
 .nav-link {
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   color: var(--color-text);
   padding: 6px 2px;
   position: relative;
   transition: color var(--transition);
+  white-space: nowrap;
 }
 
 .nav-link::after {
@@ -254,7 +292,6 @@ a {
   width: 100%;
 }
 
-/* Botón hamburguesa móvil */
 .nav-toggle {
   display: none;
   flex-direction: column;
@@ -273,7 +310,6 @@ a {
   width: 100%;
   height: 2px;
   background-color: var(--color-primary);
-  transition: transform var(--transition);
 }
 
 /* ==========================================================================
@@ -385,7 +421,7 @@ a {
 }
 
 /* ==========================================================================
-   SECCIONES GENÉRICAS
+   SECCIONS GENÈRIQUES
    ========================================================================== */
 .section {
   padding: 80px 0;
@@ -430,7 +466,7 @@ a {
 }
 
 /* ==========================================================================
-   GALERÍA DE INSTAGRAM
+   GALERIA D'INSTAGRAM
    ========================================================================== */
 .gallery-grid {
   display: grid;
@@ -488,7 +524,7 @@ a {
 }
 
 /* ==========================================================================
-   HORARIOS Y TARJETAS DE INFORMACIÓN
+   HORARIS I TARGETES
    ========================================================================== */
 .cards-grid {
   display: grid;
@@ -561,7 +597,7 @@ a {
 }
 
 /* ==========================================================================
-   UBICACIÓN
+   UBICACIÓ
    ========================================================================== */
 .location-grid {
   display: grid;
@@ -613,7 +649,7 @@ a {
 }
 
 /* ==========================================================================
-   DOCUMENTACIÓN (FUTURO)
+   DOCUMENTACIÓ
    ========================================================================== */
 .doc-card {
   display: flex;
@@ -623,7 +659,7 @@ a {
 }
 
 .doc-status {
-  align-self: flex-start;
+  display: inline-block;
   font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -649,7 +685,7 @@ a {
 }
 
 /* ==========================================================================
-   CONTACTO DIRECTO
+   CONTACTE DIRECTE
    ========================================================================== */
 .contact-section {
   padding-top: 40px;
@@ -724,7 +760,7 @@ a {
 }
 
 /* ==========================================================================
-   PIE DE PÁGINA
+   PEU DE PÀGINA
    ========================================================================== */
 .site-footer {
   background: #0d1b2a;
@@ -825,7 +861,7 @@ a {
 }
 
 /* ==========================================================================
-   ANIMACIONES DISCRETAS
+   ANIMACIONS DISCRETES
    ========================================================================== */
 .reveal {
   opacity: 0;
@@ -850,22 +886,9 @@ a {
 }
 
 /* ==========================================================================
-   DISEÑO ADAPTATIVO (TABLETS Y MÓVILES)
+   DISSENY ADAPTATIU (TABLETS I MÒBILS)
    ========================================================================== */
-@media (max-width: 960px) {
-  .hero-grid,
-  .location-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .gallery-grid,
-  .three-cols,
-  .contact-methods {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 720px) {
+@media (max-width: 1040px) {
   .nav-toggle {
     display: flex;
   }
@@ -897,6 +920,19 @@ a {
     margin-top: 6px;
   }
 
+  .hero-grid,
+  .location-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid,
+  .three-cols,
+  .contact-methods {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
   .gallery-grid,
   .two-cols,
   .three-cols,
