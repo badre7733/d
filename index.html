@@ -403,6 +403,61 @@
     </div>
   </div>
 
+  <!-- OVERLAY FLOTANTE: CENTRO DE SOPORTE / ASISTENTE DE DUDAS IA ERASMUS+ -->
+  <div class="ai-assistant-widget" id="aiAssistantWidget">
+    <button
+      type="button"
+      class="ai-fab"
+      id="aiFab"
+      aria-expanded="false"
+      aria-controls="aiPanel"
+    >
+      <span class="ai-fab-icon" aria-hidden="true">✦</span>
+      <span class="ai-fab-label" data-i18n="ai_fab_label">Suport Erasmus+</span>
+    </button>
+
+    <section
+      class="ai-panel"
+      id="aiPanel"
+      role="dialog"
+      aria-labelledby="aiPanelTitle"
+      hidden
+    >
+      <header class="ai-panel-header">
+        <div class="ai-header-info">
+          <div class="ai-avatar" aria-hidden="true">EMT</div>
+          <div>
+            <h2 id="aiPanelTitle" data-i18n="ai_title">Assistent Erasmus+ EMT</h2>
+            <span class="ai-status"><span class="ai-dot"></span> <span data-i18n="ai_subtitle">Centre de suport · Granollers</span></span>
+          </div>
+        </div>
+        <button type="button" class="ai-close-btn" id="aiCloseBtn" aria-label="Tancar assistent">&times;</button>
+      </header>
+
+      <div class="ai-messages" id="aiMessages" aria-live="polite"></div>
+
+      <div class="ai-chips" id="aiChips" aria-label="Preguntes freqüents"></div>
+
+      <form class="ai-input-area" id="aiForm" autocomplete="off">
+        <label for="aiInput" class="sr-only" data-i18n="ai_input_placeholder">Escriu el teu dubte sobre Erasmus+...</label>
+        <input
+          type="text"
+          id="aiInput"
+          class="ai-input"
+          data-i18n-placeholder="ai_input_placeholder"
+          placeholder="Escriu el teu dubte sobre Erasmus+..."
+          maxlength="240"
+        />
+        <button type="submit" class="ai-send-btn" aria-label="Enviar pregunta">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </form>
+    </section>
+  </div>
+
   <script src="js/main.js" defer></script>
 </body>
 </html>
