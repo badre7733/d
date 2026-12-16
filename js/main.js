@@ -5,6 +5,7 @@
    2. Menú móvil accesible
    3. Animaciones discretas al hacer scroll
    4. Visor modal (Lightbox) para ampliar fotos de Instagram
+   5. Centro de soporte / Asistente IA estático con filtro estricto de pertinencia
    ========================================================================== */
 
 const TRANSLATIONS = {
@@ -78,7 +79,26 @@ const TRANSLATIONS = {
     contact_phone_action: "Trucar ara →",
     contact_ig_label: "Instagram oficial",
     contact_ig_action: "Enviar missatge directe →",
-    footer_top: "Tornar amunt ↑"
+    footer_top: "Tornar amunt ↑",
+    ai_fab_label: "Suport Erasmus+",
+    ai_title: "Assistent Erasmus+ EMT",
+    ai_subtitle: "Centre de suport · Granollers",
+    ai_input_placeholder: "Pregunta sobre Erasmus+, horaris o contacte...",
+    ai_welcome: "Hola! Soc l'assistent informatiu d'<strong>EMT International</strong>. Puc ajudar-te amb dubtes sobre mobilitat Erasmus+, horaris de secretaria, ubicació, documentació o contacte oficial.",
+    ai_offtopic: "Només puc respondre preguntes relacionades amb el programa <strong>Erasmus+</strong> i l'<strong>Institut Escola Municipal del Treball (EMT Granollers)</strong> (horaris, ubicació, documentació, pràctiques o contacte).",
+    ai_chips: [
+      { label: "Horaris d'atenció", query: "Quins són els horaris de secretaria?" },
+      { label: "On és l'institut?", query: "On està ubicat l'EMT Granollers?" },
+      { label: "Contacte Erasmus+", query: "Com contactar amb coordinació?" },
+      { label: "Documentació", query: "On està la documentació Erasmus?" }
+    ],
+    ai_answers: {
+      horarios: "L'institut obre de dilluns a divendres de <strong>08:00 a 14:30 h</strong> i de <strong>15:00 a 21:00 h</strong>. La secretaria atén de <strong>09:00 a 13:30 h</strong> i de <strong>16:00 a 19:00 h</strong>. Per a consultes Erasmus+ es recomana demanar cita prèvia a <a href='mailto:oficines@iesemt.net'>oficines@iesemt.net</a>.",
+      ubicacion: "Estem al <strong>Carrer de Roger de Flor, 66, 08401 Granollers (Barcelona)</strong>. Pots veure el mapa interactiu a la secció <a href='#ubicacion'>Ubicació</a>.",
+      contacto: "Pots contactar oficialment per correu a <a href='mailto:oficines@iesemt.net'>oficines@iesemt.net</a>, trucant al <strong>93 879 55 18</strong> o per missatge a <a href='https://www.instagram.com/emtinternational/' target='_blank' rel='noopener noreferrer'>@emtinternational</a>.",
+      documentacion: "L'apartat de <a href='#documentacion'>Documentació</a> està preparat per publicar properament les bases, la Guia de l'Estudiant i els models de <em>Learning Agreement</em>.",
+      erasmus: "El programa <strong>Erasmus+ KA1</strong> de l'EMT Granollers impulsa pràctiques en empreses europees i mobilitat per a alumnat i professorat. Segueix les novetats a <a href='https://www.instagram.com/emtinternational/' target='_blank' rel='noopener noreferrer'>@emtinternational</a> o escriu a <a href='mailto:oficines@iesemt.net'>oficines@iesemt.net</a>."
+    }
   },
   es: {
     skip_link: "Saltar al contenido principal",
@@ -150,7 +170,26 @@ const TRANSLATIONS = {
     contact_phone_action: "Llamar ahora →",
     contact_ig_label: "Instagram oficial",
     contact_ig_action: "Enviar mensaje directo →",
-    footer_top: "Volver arriba ↑"
+    footer_top: "Volver arriba ↑",
+    ai_fab_label: "Soporte Erasmus+",
+    ai_title: "Asistente Erasmus+ EMT",
+    ai_subtitle: "Centro de soporte · Granollers",
+    ai_input_placeholder: "Pregunta sobre Erasmus+, horarios o contacto...",
+    ai_welcome: "¡Hola! Soy el asistente informativo de <strong>EMT International</strong>. Puedo ayudarte con dudas sobre movilidad Erasmus+, horarios de secretaría, ubicación, documentación o contacto oficial.",
+    ai_offtopic: "Solo puedo responder preguntas pertinentes sobre el programa <strong>Erasmus+</strong> y el <strong>Institut Escola Municipal del Treball (EMT Granollers)</strong> (horarios, ubicación, documentación, prácticas o contacto).",
+    ai_chips: [
+      { label: "Horarios de atención", query: "¿Cuáles son los horarios de secretaría?" },
+      { label: "¿Dónde está el centro?", query: "¿Dónde está ubicado el EMT Granollers?" },
+      { label: "Contacto Erasmus+", query: "¿Cómo contactar con coordinación?" },
+      { label: "Documentación", query: "¿Dónde está la documentación Erasmus?" }
+    ],
+    ai_answers: {
+      horarios: "El instituto abre de lunes a viernes de <strong>08:00 a 14:30 h</strong> y de <strong>15:00 a 21:00 h</strong>. La secretaría atiende de <strong>09:00 a 13:30 h</strong> y de <strong>16:00 a 19:00 h</strong>. Para consultas Erasmus+ se recomienda pedir cita previa en <a href='mailto:oficines@iesemt.net'>oficines@iesemt.net</a>.",
+      ubicacion: "Estamos en <strong>Carrer de Roger de Flor, 66, 08401 Granollers (Barcelona)</strong>. Puedes ver el mapa interactivo en la sección <a href='#ubicacion'>Ubicación</a>.",
+      contacto: "Puedes contactar oficialmente por correo en <a href='mailto:oficines@iesemt.net'>oficines@iesemt.net</a>, llamando al <strong>93 879 55 18</strong> o por mensaje en <a href='https://www.instagram.com/emtinternational/' target='_blank' rel='noopener noreferrer'>@emtinternational</a>.",
+      documentacion: "El apartado de <a href='#documentacion'>Documentación</a> está preparado para publicar próximamente las bases, la Guía del Estudiante y los modelos de <em>Learning Agreement</em>.",
+      erasmus: "El programa <strong>Erasmus+ KA1</strong> del EMT Granollers impulsa prácticas en empresas europeas y movilidad para alumnado y profesorado. Sigue las novedades en <a href='https://www.instagram.com/emtinternational/' target='_blank' rel='noopener noreferrer'>@emtinternational</a> o escribe a <a href='mailto:oficines@iesemt.net'>oficines@iesemt.net</a>."
+    }
   },
   en: {
     skip_link: "Skip to main content",
@@ -222,7 +261,26 @@ const TRANSLATIONS = {
     contact_phone_action: "Call now →",
     contact_ig_label: "Official Instagram",
     contact_ig_action: "Send direct message →",
-    footer_top: "Back to top ↑"
+    footer_top: "Back to top ↑",
+    ai_fab_label: "Erasmus+ Support",
+    ai_title: "EMT Erasmus+ Assistant",
+    ai_subtitle: "Support Center · Granollers",
+    ai_input_placeholder: "Ask about Erasmus+, hours, or contact...",
+    ai_welcome: "Hello! I am the <strong>EMT International</strong> support assistant. I can help you with questions about Erasmus+ mobility, office hours, location, documentation, or official contact.",
+    ai_offtopic: "I can only answer relevant questions related to the <strong>Erasmus+</strong> programme and <strong>Institut Escola Municipal del Treball (EMT Granollers)</strong> (hours, location, documentation, internships, or contact).",
+    ai_chips: [
+      { label: "Opening hours", query: "What are the office hours?" },
+      { label: "School location", query: "Where is EMT Granollers located?" },
+      { label: "Erasmus+ contact", query: "How to contact coordination?" },
+      { label: "Documentation", query: "Where is the Erasmus documentation?" }
+    ],
+    ai_answers: {
+      horarios: "The school is open Monday to Friday from <strong>08:00 to 14:30</strong> and <strong>15:00 to 21:00</strong>. The office is open from <strong>09:00 to 13:30</strong> and <strong>16:00 to 19:00</strong>. For Erasmus+ inquiries, booking an email appointment at <a href='mailto:oficines@iesemt.net'>oficines@iesemt.net</a> is recommended.",
+      ubicacion: "We are located at <strong>Carrer de Roger de Flor, 66, 08401 Granollers (Barcelona)</strong>. Check the interactive map in the <a href='#ubicacion'>Location</a> section.",
+      contacto: "You can reach us officially by email at <a href='mailto:oficines@iesemt.net'>oficines@iesemt.net</a>, by phone at <strong>+34 93 879 55 18</strong>, or via <a href='https://www.instagram.com/emtinternational/' target='_blank' rel='noopener noreferrer'>@emtinternational</a>.",
+      documentacion: "The <a href='#documentacion'>Documentation</a> section is ready to host official guidelines, the Student Guide, and <em>Learning Agreement</em> templates once published.",
+      erasmus: "The <strong>Erasmus+ KA1</strong> programme at EMT Granollers supports internships in European companies and mobility for students and staff. Follow updates on <a href='https://www.instagram.com/emtinternational/' target='_blank' rel='noopener noreferrer'>@emtinternational</a> or email <a href='mailto:oficines@iesemt.net'>oficines@iesemt.net</a>."
+    }
   },
   fr: {
     skip_link: "Aller au contenu principal",
@@ -294,7 +352,26 @@ const TRANSLATIONS = {
     contact_phone_action: "Appeler maintenant →",
     contact_ig_label: "Instagram officiel",
     contact_ig_action: "Envoyer un message direct →",
-    footer_top: "Haut de page ↑"
+    footer_top: "Haut de page ↑",
+    ai_fab_label: "Support Erasmus+",
+    ai_title: "Assistant Erasmus+ EMT",
+    ai_subtitle: "Centre de support · Granollers",
+    ai_input_placeholder: "Posez votre question sur Erasmus+...",
+    ai_welcome: "Bonjour ! Je suis l'assistant d'<strong>EMT International</strong>. Je peux répondre à vos questions sur la mobilité Erasmus+, les horaires, l'adresse, la documentation ou le contact.",
+    ai_offtopic: "Je ne peux répondre qu'aux questions pertinentes concernant le programme <strong>Erasmus+</strong> et l'<strong>Institut Escola Municipal del Treball (EMT Granollers)</strong>.",
+    ai_chips: [
+      { label: "Horaires", query: "Quels sont les horaires du secrétariat ?" },
+      { label: "Localisation", query: "Où se trouve l'institut ?" },
+      { label: "Contact", query: "Comment contacter la coordination ?" },
+      { label: "Documentation", query: "Où est la documentation ?" }
+    ],
+    ai_answers: {
+      horarios: "L'institut est ouvert du lundi au vendredi de <strong>08h00 à 14h30</strong> et de <strong>15h00 à 21h00</strong>. Le secrétariat reçoit de <strong>09h00 à 13h30</strong> et de <strong>16h00 à 19h00</strong>. Rendez-vous conseillé via <a href='mailto:oficines@iesemt.net'>oficines@iesemt.net</a>.",
+      ubicacion: "Nous sommes situés au <strong>Carrer de Roger de Flor, 66, 08401 Granollers (Barcelone)</strong>. Voir la section <a href='#ubicacion'>Localisation</a>.",
+      contacto: "Contactez-nous par e-mail à <a href='mailto:oficines@iesemt.net'>oficines@iesemt.net</a>, par téléphone au <strong>+34 93 879 55 18</strong> ou sur <a href='https://www.instagram.com/emtinternational/' target='_blank' rel='noopener noreferrer'>@emtinternational</a>.",
+      documentacion: "La section <a href='#documentacion'>Documentation</a> accueillera prochainement les règlements, le Guide de l'Étudiant et les modèles de <em>Learning Agreement</em>.",
+      erasmus: "Le programme <strong>Erasmus+ KA1</strong> d'EMT Granollers finance des stages en Europe et des mobilités. Suivez <a href='https://www.instagram.com/emtinternational/' target='_blank' rel='noopener noreferrer'>@emtinternational</a>."
+    }
   },
   de: {
     skip_link: "Zum Hauptinhalt springen",
@@ -366,7 +443,26 @@ const TRANSLATIONS = {
     contact_phone_action: "Jetzt anrufen →",
     contact_ig_label: "Offizielles Instagram",
     contact_ig_action: "Direktnachricht senden →",
-    footer_top: "Nach oben ↑"
+    footer_top: "Nach oben ↑",
+    ai_fab_label: "Erasmus+ Support",
+    ai_title: "EMT Erasmus+ Assistent",
+    ai_subtitle: "Support-Center · Granollers",
+    ai_input_placeholder: "Frage zu Erasmus+, Zeiten oder Kontakt...",
+    ai_welcome: "Hallo! Ich bin der Info-Assistent von <strong>EMT International</strong>. Ich beantworte Fragen zu Erasmus+, Öffnungszeiten, Standort, Dokumentation und Kontakt.",
+    ai_offtopic: "Ich beantworte ausschließlich relevante Fragen zum Programm <strong>Erasmus+</strong> und zum <strong>Institut Escola Municipal del Treball (EMT Granollers)</strong>.",
+    ai_chips: [
+      { label: "Öffnungszeiten", query: "Wie sind die Öffnungszeiten?" },
+      { label: "Standort", query: "Wo liegt die Schule?" },
+      { label: "Kontakt", query: "Wie erreiche ich die Koordination?" },
+      { label: "Dokumentation", query: "Wo finde ich die Dokumente?" }
+    ],
+    ai_answers: {
+      horarios: "Die Schule ist Mo–Fr von <strong>08:00–14:30 Uhr</strong> und <strong>15:00–21:00 Uhr</strong> geöffnet. Sekretariat: <strong>09:00–13:30 Uhr</strong> und <strong>16:00–19:00 Uhr</strong>. Termin per E-Mail an <a href='mailto:oficines@iesemt.net'>oficines@iesemt.net</a>.",
+      ubicacion: "Adresse: <strong>Carrer de Roger de Flor, 66, 08401 Granollers (Barcelona)</strong>. Siehe <a href='#ubicacion'>Standort</a>.",
+      contacto: "E-Mail: <a href='mailto:oficines@iesemt.net'>oficines@iesemt.net</a> · Telefon: <strong>+34 93 879 55 18</strong> · Instagram: <a href='https://www.instagram.com/emtinternational/' target='_blank' rel='noopener noreferrer'>@emtinternational</a>.",
+      documentacion: "Im Bereich <a href='#documentacion'>Dokumentation</a> werden demnächst Leitfäden und <em>Learning Agreements</em> veröffentlicht.",
+      erasmus: "<strong>Erasmus+ KA1</strong> an der EMT Granollers ermöglicht Auslandspraktika in Europa. Infos auf <a href='https://www.instagram.com/emtinternational/' target='_blank' rel='noopener noreferrer'>@emtinternational</a>."
+    }
   },
   it: {
     skip_link: "Vai al contenuto principale",
@@ -438,7 +534,26 @@ const TRANSLATIONS = {
     contact_phone_action: "Chiama ora →",
     contact_ig_label: "Instagram ufficiale",
     contact_ig_action: "Invia messaggio diretto →",
-    footer_top: "Torna su ↑"
+    footer_top: "Torna su ↑",
+    ai_fab_label: "Supporto Erasmus+",
+    ai_title: "Assistente Erasmus+ EMT",
+    ai_subtitle: "Centro supporto · Granollers",
+    ai_input_placeholder: "Chiedi su Erasmus+, orari o contatti...",
+    ai_welcome: "Ciao! Sono l'assistente di <strong>EMT International</strong>. Posso aiutarti con domande su Erasmus+, orari, sede, documentazione o contatti ufficiali.",
+    ai_offtopic: "Posso rispondere solo a domande pertinenti sul programma <strong>Erasmus+</strong> e sull'<strong>Institut Escola Municipal del Treball (EMT Granollers)</strong>.",
+    ai_chips: [
+      { label: "Orari", query: "Quali sono gli orari di segreteria?" },
+      { label: "Dove siamo", query: "Dove si trova l'istituto?" },
+      { label: "Contatti", query: "Come contattare il coordinamento?" },
+      { label: "Documentazione", query: "Dov'è la documentazione?" }
+    ],
+    ai_answers: {
+      horarios: "L'istituto è aperto lun–ven <strong>08:00–14:30</strong> e <strong>15:00–21:00</strong>. Segreteria: <strong>09:00–13:30</strong> e <strong>16:00–19:00</strong>. Appuntamento consigliato via <a href='mailto:oficines@iesemt.net'>oficines@iesemt.net</a>.",
+      ubicacion: "Siamo in <strong>Carrer de Roger de Flor, 66, 08401 Granollers (Barcellona)</strong>. Vedi la sezione <a href='#ubicacion'>Dove siamo</a>.",
+      contacto: "Scrivi a <a href='mailto:oficines@iesemt.net'>oficines@iesemt.net</a>, chiama il <strong>+34 93 879 55 18</strong> o visita <a href='https://www.instagram.com/emtinternational/' target='_blank' rel='noopener noreferrer'>@emtinternational</a>.",
+      documentacion: "Nella sezione <a href='#documentacion'>Documentazione</a> saranno pubblicati prossimamente bandi e modelli di <em>Learning Agreement</em>.",
+      erasmus: "Il programma <strong>Erasmus+ KA1</strong> di EMT Granollers promuove tirocini in Europa. Seguici su <a href='https://www.instagram.com/emtinternational/' target='_blank' rel='noopener noreferrer'>@emtinternational</a>."
+    }
   },
   pt: {
     skip_link: "Saltar para o conteúdo principal",
@@ -510,14 +625,33 @@ const TRANSLATIONS = {
     contact_phone_action: "Ligar agora →",
     contact_ig_label: "Instagram oficial",
     contact_ig_action: "Enviar mensagem direta →",
-    footer_top: "Voltar ao topo ↑"
+    footer_top: "Voltar ao topo ↑",
+    ai_fab_label: "Suporte Erasmus+",
+    ai_title: "Assistente Erasmus+ EMT",
+    ai_subtitle: "Centro de suporte · Granollers",
+    ai_input_placeholder: "Pergunta sobre Erasmus+, horários ou contacto...",
+    ai_welcome: "Olá! Sou o assistente de <strong>EMT International</strong>. Posso ajudar com dúvidas sobre mobilidade Erasmus+, horários, localização, documentação ou contacto oficial.",
+    ai_offtopic: "Apenas posso responder a perguntas pertinentes sobre o programa <strong>Erasmus+</strong> e o <strong>Institut Escola Municipal del Treball (EMT Granollers)</strong>.",
+    ai_chips: [
+      { label: "Horários", query: "Quais são os horários da secretaria?" },
+      { label: "Localização", query: "Onde fica a escola?" },
+      { label: "Contacto", query: "Como contactar a coordenação?" },
+      { label: "Documentação", query: "Onde está a documentação?" }
+    ],
+    ai_answers: {
+      horarios: "A escola funciona de seg. a sex. das <strong>08:00 às 14:30</strong> e das <strong>15:00 às 21:00</strong>. Secretaria: <strong>09:00–13:30</strong> e <strong>16:00–19:00</strong>. Marcação via <a href='mailto:oficines@iesemt.net'>oficines@iesemt.net</a>.",
+      ubicacion: "Estamos em <strong>Carrer de Roger de Flor, 66, 08401 Granollers (Barcelona)</strong>. Consulta a secção <a href='#ubicacion'>Localização</a>.",
+      contacto: "Contacta por e-mail em <a href='mailto:oficines@iesemt.net'>oficines@iesemt.net</a>, telefone <strong>+34 93 879 55 18</strong> ou <a href='https://www.instagram.com/emtinternational/' target='_blank' rel='noopener noreferrer'>@emtinternational</a>.",
+      documentacion: "A secção <a href='#documentacion'>Documentação</a> está preparada para publicar em breve os regulamentos e modelos de <em>Learning Agreement</em>.",
+      erasmus: "O programa <strong>Erasmus+ KA1</strong> da EMT Granollers promove estágios na Europa. Acompanha em <a href='https://www.instagram.com/emtinternational/' target='_blank' rel='noopener noreferrer'>@emtinternational</a>."
+    }
   }
 };
 
 document.addEventListener("DOMContentLoaded", () => {
   let currentLang = "ca";
 
-  // 1. CANVI D'IDIOMA (CATALÀ PER DEFECTE + IDIOMES ERASMUS+)
+  // 1. CANVI D'IDIOMA
   const langSelect = document.getElementById("langSelect");
 
   function applyLanguage(lang) {
@@ -532,31 +666,25 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
 
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-placeholder");
+      if (dict[key]) {
+        el.setAttribute("placeholder", dict[key]);
+      }
+    });
+
+    renderAssistantChips();
+
     try {
       localStorage.setItem("emt_erasmus_lang", lang);
-    } catch (e) {
-      // Ignorar si el navegador bloquea localStorage
-    }
+    } catch (e) {}
   }
 
-  // Cargar idioma guardado si el usuario lo cambió previamente; si no, Catalán ("ca")
   let savedLang = "ca";
   try {
     const stored = localStorage.getItem("emt_erasmus_lang");
-    if (stored && TRANSLATIONS[stored]) {
-      savedLang = stored;
-    }
-  } catch (e) {
-    savedLang = "ca";
-  }
-
-  if (langSelect) {
-    langSelect.value = savedLang;
-    langSelect.addEventListener("change", (e) => {
-      applyLanguage(e.target.value);
-    });
-  }
-  applyLanguage(savedLang);
+    if (stored && TRANSLATIONS[stored]) savedLang = stored;
+  } catch (e) {}
 
   // 2. MENÚ MÒBIL RESPONSIVE
   const navToggle = document.getElementById("navToggle");
@@ -638,9 +766,120 @@ document.addEventListener("DOMContentLoaded", () => {
   if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
   if (lightboxBackdrop) lightboxBackdrop.addEventListener("click", closeLightbox);
 
+  // 5. CENTRO DE SOPORTE / ASISTENTE DE DUDAS IA (SOLO PREGUNTAS PERTINENTES)
+  const aiFab = document.getElementById("aiFab");
+  const aiPanel = document.getElementById("aiPanel");
+  const aiCloseBtn = document.getElementById("aiCloseBtn");
+  const aiMessages = document.getElementById("aiMessages");
+  const aiChips = document.getElementById("aiChips");
+  const aiForm = document.getElementById("aiForm");
+  const aiInput = document.getElementById("aiInput");
+  let welcomeShown = false;
+
+  function normalizeText(str) {
+    return str
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .trim();
+  }
+
+  function appendMessage(htmlText, sender) {
+    if (!aiMessages) return;
+    const msg = document.createElement("div");
+    msg.className = `ai-msg ${sender === "user" ? "ai-msg-user" : "ai-msg-bot"}`;
+    if (sender === "user") {
+      msg.textContent = htmlText;
+    } else {
+      msg.innerHTML = htmlText;
+    }
+    aiMessages.appendChild(msg);
+    aiMessages.scrollTop = aiMessages.scrollHeight;
+  }
+
+  function getRelevantReply(rawQuery) {
+    const dict = TRANSLATIONS[currentLang] || TRANSLATIONS.ca;
+    const q = normalizeText(rawQuery);
+
+    // Detección estricta de temas pertinentes a EMT International / Erasmus+
+    const isHours = /(horari|horario|hora|obertura|apertura|secretaria|cita|tancat|cerrado|open|hours|zeit|orari)/i.test(q);
+    const isLocation = /(ubicacio|ubicacion|adreca|direccion|on sou|donde|granollers|roger de flor|mapa|map|location|standort|sede|localizacao)/i.test(q);
+    const isContact = /(contact|correu|correo|email|mail|telefon|telefono|trucar|llamar|instagram|insta|coordinacio|coordinacion|phone|kontakt|contatt)/i.test(q);
+    const isDocs = /(document|pdf|guia|guide|learning agreement|acord|acuerdo|convocatoria|bases|requisit|beca|grant|stipend|borsa)/i.test(q);
+    const isErasmusGeneral = /(erasmus|emt|mobilitat|movilidad|mobility|practiques|practicas|internship|stage|tirocin|estagio|europa|europe|ka1|institut|escola|treball)/i.test(q);
+
+    if (isHours) return dict.ai_answers.horarios;
+    if (isLocation) return dict.ai_answers.ubicacion;
+    if (isContact) return dict.ai_answers.contacto;
+    if (isDocs) return dict.ai_answers.documentacion;
+    if (isErasmusGeneral) return dict.ai_answers.erasmus;
+
+    // Si la pregunta no es pertinente al portal Erasmus+ / EMT, rechazar educadamente
+    return dict.ai_offtopic;
+  }
+
+  function handleUserQuestion(text) {
+    const clean = text.trim();
+    if (!clean) return;
+    appendMessage(clean, "user");
+    const reply = getRelevantReply(clean);
+    setTimeout(() => {
+      appendMessage(reply, "bot");
+    }, 220);
+  }
+
+  function renderAssistantChips() {
+    if (!aiChips) return;
+    const dict = TRANSLATIONS[currentLang] || TRANSLATIONS.ca;
+    aiChips.innerHTML = "";
+    (dict.ai_chips || []).forEach((chip) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "ai-chip";
+      btn.textContent = chip.label;
+      btn.addEventListener("click", () => handleUserQuestion(chip.query));
+      aiChips.appendChild(btn);
+    });
+  }
+
+  function toggleAssistant(forceState) {
+    if (!aiPanel || !aiFab) return;
+    const shouldOpen = typeof forceState === "boolean" ? forceState : aiPanel.hidden;
+    aiPanel.hidden = !shouldOpen;
+    aiFab.setAttribute("aria-expanded", String(shouldOpen));
+
+    if (shouldOpen) {
+      if (!welcomeShown) {
+        const dict = TRANSLATIONS[currentLang] || TRANSLATIONS.ca;
+        appendMessage(dict.ai_welcome, "bot");
+        welcomeShown = true;
+      }
+      if (aiInput) aiInput.focus();
+    }
+  }
+
+  if (aiFab) aiFab.addEventListener("click", () => toggleAssistant());
+  if (aiCloseBtn) aiCloseBtn.addEventListener("click", () => toggleAssistant(false));
+
+  if (aiForm && aiInput) {
+    aiForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const val = aiInput.value;
+      aiInput.value = "";
+      handleUserQuestion(val);
+    });
+  }
+
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && lightbox && !lightbox.hidden) {
-      closeLightbox();
+    if (event.key === "Escape") {
+      if (lightbox && !lightbox.hidden) closeLightbox();
+      if (aiPanel && !aiPanel.hidden) toggleAssistant(false);
     }
   });
+
+  if (langSelect) {
+    langSelect.value = savedLang;
+    langSelect.addEventListener("change", (e) => applyLanguage(e.target.value));
+  }
+  applyLanguage(savedLang);
 });
